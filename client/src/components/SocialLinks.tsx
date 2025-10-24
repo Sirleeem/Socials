@@ -1,4 +1,4 @@
-import { SiInstagram, SiX, SiLinkedin, SiGithub, SiTiktok, SiYoutube } from 'react-icons/si';
+import { SiInstagram, SiX, SiGithub, SiTiktok, SiReddit, SiSnapchat } from 'react-icons/si';
 import { Globe } from 'lucide-react';
 import SocialLinkCard from './SocialLinkCard';
 
@@ -8,7 +8,7 @@ export interface SocialLink {
   label: string;
   url: string;
   username?: string;
-  icon: 'instagram' | 'twitter' | 'linkedin' | 'github' | 'tiktok' | 'youtube' | 'website';
+  icon: 'instagram' | 'twitter' | 'github' | 'tiktok' | 'reddit' | 'snapchat' | 'website';
 }
 
 interface SocialLinksProps {
@@ -18,10 +18,10 @@ interface SocialLinksProps {
 const iconMap = {
   instagram: <SiInstagram className="w-full h-full" />,
   twitter: <SiX className="w-full h-full" />,
-  linkedin: <SiLinkedin className="w-full h-full" />,
   github: <SiGithub className="w-full h-full" />,
   tiktok: <SiTiktok className="w-full h-full" />,
-  youtube: <SiYoutube className="w-full h-full" />,
+  reddit: <SiReddit className="w-full h-full" />,
+  snapchat: <SiSnapchat className="w-full h-full" />,
   website: <Globe className="w-full h-full" />,
 };
 

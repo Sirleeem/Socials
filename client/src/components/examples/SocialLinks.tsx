@@ -19,11 +19,11 @@ const mockLinks: SocialLink[] = [
   },
   {
     id: '3',
-    platform: 'linkedin',
-    label: 'LinkedIn',
-    url: 'https://linkedin.com/in/alexmorgan',
-    username: 'Alex Morgan',
-    icon: 'linkedin',
+    platform: 'snapchat',
+    label: 'Snapchat',
+    url: 'https://snapchat.com/add/alexmorgan',
+    username: '@alexmorgan',
+    icon: 'snapchat',
   },
   {
     id: '4',
@@ -35,11 +35,11 @@ const mockLinks: SocialLink[] = [
   },
   {
     id: '5',
-    platform: 'youtube',
-    label: 'YouTube',
-    url: 'https://youtube.com/@alexmorgan',
-    username: '@alexmorgan',
-    icon: 'youtube',
+    platform: 'reddit',
+    label: 'Reddit',
+    url: 'https://reddit.com/user/alexmorgan',
+    username: 'u/alexmorgan',
+    icon: 'reddit',
   },
   {
     id: '6',
