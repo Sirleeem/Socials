@@ -22,7 +22,7 @@ export class MemStorage implements IStorage {
       id: profileId,
       name: "Sirleeem",
       bio: "Creative designer & developer sharing inspiration, tutorials, and projects across the web",
-      imageUrl: "/attached_assets/generated_images/Professional_profile_picture_placeholder_a7f29070.png",
+      imageUrl: "/attached_assets/generated_images/Professional_profile_picture_placeholder_a7f29070.jpg",
       initials: "S",
     };
 
